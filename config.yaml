@@ -1,0 +1,47 @@
+default_chat_model:
+    name: qiniu-def-chat
+    model_type: chat
+    model_provider: openai-compatible
+    base_url: https://api.qnaigc.com/v1
+    api_key_env: DEF_API_KEY
+    model: deepseek/deepseek-v3.2-exp
+heavy_chat_model:
+    name: gcli-chat
+    model_type: chat
+    model_provider: openai-compatible
+    base_url: https://gcli.ggchan.dev/v1
+    api_key_env: HEA_API_KEY
+    model: gemini-2.5-pro
+light_chat_model:
+    name: qiniu-light-chat
+    model_type: chat
+    model_provider: openai-compatible
+    base_url: https://api.qnaigc.com/v1
+    api_key_env: LIGHT_API_KEY
+    model: deepseek/deepseek-v3.2-exp
+think_chat_model:
+    name: qiniu-think-chat
+    model_type: chat
+    model_provider: openai-compatible
+    base_url: https://api.qnaigc.com/v1
+    api_key_env: THINK_API_KEY
+    model: moonshotai/kimi-k2-thinking
+default_embedding_model:
+    name: guiji-emb
+    model_type: embedding
+    model_provider: openai-compatible
+    base_url: https://api.siliconflow.cn/v1
+    api_key_env: EMB_API_KEY
+    model: Qwen/Qwen3-Embedding-8B
+db:
+    PGHOST: localhost
+    PGPORT: 5432
+    PGDATABASE: postgres
+    PGUSER: postgres
+    PGPASSWORD: PG_PASSWORD
+db_vector:
+    PGHOST: localhost
+    PGPORT: 5432
+    PGDATABASE: vector_db
+    PGUSER: postgres
+    PGPASSWORD: PG_PASSWORD
